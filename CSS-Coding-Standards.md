@@ -216,26 +216,7 @@ background-position: center;
 
 ---
 
-## 12. Avoid Overriding Bootstrap Classes
-- When using Bootstrap, avoid overriding its core classes directly. Instead, create custom classes to extend or customize styles.
-
-### Incorrect:
-```css
-.btn {
-  background-color: red;
-}
-```
-
-### Correct:
-```css
-.custom-btn {
-  background-color: red;
-}
-```
-
----
-
-## 13. Keep Files Manageable
+## 12. Keep Files Manageable
 - Organize styles into multiple CSS files if the project becomes large.
 
 ### Example:
@@ -246,12 +227,12 @@ background-position: center;
 
 ---
 
-## 14. Lint and Format CSS Automatically
+## 13. Lint and Format CSS Automatically
 - Use CSS linters like **stylelint** and formatters like **Prettier** to maintain consistency and catch potential issues.
 
 ---
 
-## 15. Responsive Design Principles
+## 14. Responsive Design Principles
 - Follow a **mobile-first** approach by writing styles for smaller screens first and adding media queries for larger screens.
 - Use Bootstrap’s responsive utility classes when possible to minimize custom breakpoints.
 
