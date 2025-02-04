@@ -1,5 +1,3 @@
-# 🛠 HTML Coding Standards
-
 ## 1. Consistent Indentation
 - Use consistent indentation, preferably **2 or 4 spaces**.
 - Always indent nested elements to improve code readability.
